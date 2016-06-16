@@ -18,11 +18,12 @@ The workspace can now be sourced to append the proper paths to ROS environment v
 source devel/setup.bash
 ```
 
+It is helpful-especially if you have multiple versions of ROS on your system-to add the following lines to your .bashrc file. This makes setting the proper ROS distribution much less time-consuming.
 ```
 set_indigo () {
     export ROBOT=$HOSTNAME
     source /opt/ros/indigo/setup.bash
-    source ~/catkin_ws/devel/setup.bash
-    export ROS_PACKAGE_PATH=/home/ian/catkin_ws/src:/opt/ros/indigo/share:/opt/ros/indigo/stacks:/home/ian/rosbuild_ws/vicon/ros
+    source ~/pomdp_experiment_ws/devel/setup.bash
+    export ROS_PACKAGE_PATH=/home/user/pomdp_experiment_ws/src:/opt/ros/indigo/share:/opt/ros/indigo/stacks:/home/user/rosbuild_ws/vicon/ros
 ```
 
