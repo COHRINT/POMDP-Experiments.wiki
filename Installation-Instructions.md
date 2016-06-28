@@ -33,7 +33,7 @@ set_indigo () {
     export ROS_PACKAGE_PATH=/home/$user/$workspace/src:/opt/ros/indigo/share:/opt/ros/indigo/stacks:/home/$user/rosbuild_ws/vicon/ros
 }
 ```
-**IMPORTANT:** Replace `$workspace` with the name of your catkin workspace and `$user` with your username on your machine. If you followed the instructions above, use "catkin_ws" for `$workspace`.
+**IMPORTANT:** Replace `$workspace` with the name of your catkin workspace and `$user` with your username on your machine.
 
 Once `set_indigo` has been added to `.bashrc`, save the file. You only need to do this step once!
 
