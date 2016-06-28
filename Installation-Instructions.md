@@ -37,3 +37,9 @@ set_indigo () {
 
 Once `set_indigo` has been added to `.bashrc`, save the file. You only need to do this step once!
 
+Finally, navigate to the launch folder, `catkin_ws/src/pomdp_experiment/launch/`, and change lines 9 & 10 in the `startup.sh` file to your username and workspace name.
+```
+user="ian"
+workspace="catkin_ws"
+```
+You should now be ready to run the experiment. Please see the [run instructions page](http://github.com/COHRINT/POMDP-Experiment/wiki/Run-Instructions) next.
