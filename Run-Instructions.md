@@ -1,9 +1,11 @@
 ### Running the Experiment
 
 #### The Easy Way
-Navigate to the workspace that contains the experiment code. In the `/src/` directory there is a shell script called `startup.sh` that will launch everything needed to run the experiment with minimal user input. _*Note: this script requires xterm in order to run._
+Navigate to the workspace that contains the experiment code. In the `/launch/` directory there is a shell script called `startup.sh` that will launch everything needed to run the experiment with minimal user input. _*Note: this script requires xterm in order to run._
 
 Just follow the prompts in the terminal in which you ran the script. The password to ssh into the robots is "unicorn".
+
+To change the policy used for the experiment, change line 4 in `goals.launch`, located in the launch folder, to a path to the desired policy.
 
 #### The Hard Way
 If you encounter problems using the startup script, enter the commands in this section instead, and submit relevant script-related errors to the [Issues page.](http://github.com/COHRINT/POMDP-Experiments/issues)
