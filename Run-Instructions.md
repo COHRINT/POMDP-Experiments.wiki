@@ -8,7 +8,7 @@ Just follow the prompts in the terminal in which you ran the script. The passwor
 #### The Hard Way
 If you encounter problems using the startup script, enter the commands in this section instead, and submit relevant script-related errors to the [Issues page.](http://github.com/COHRINT/POMDP-Experiments/issues)
 
-The following steps assume you have create a function in your `.bashrc` file called `set_indigo` to set the ROS distribution and source your workspace. If you haven't done this yet, please see [the installation wiki page.](http://github.com/COHRINT/POMDP-Experiments/wiki/Installation-Instructions)
+The following steps assume you have created a function in your `.bashrc` file called `set_indigo` to set the ROS distribution and source your workspace. If you haven't done this yet, please see [the installation wiki page.](http://github.com/COHRINT/POMDP-Experiments/wiki/Installation-Instructions)
 
 Open a new terminal window and type
 ```
