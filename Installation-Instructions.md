@@ -52,4 +52,4 @@ catkin_make
 ```
 If there are errors, there may be dependencies that need to be resolved before the workspace can be built. Do this until the workspace builds with no errors.
 
-You should now be ready to run the experiment. Please see the [run instructions page](http://github.com/COHRINT/POMDP-Experiment/wiki/Run-Instructions) next.
+You should now be ready to run the experiment. Please see the [run instructions page](https://github.com/COHRINT/POMDP-Experiment/wiki/Run-Instructions) next.
