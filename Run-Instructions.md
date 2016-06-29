@@ -5,6 +5,7 @@ Navigate to the workspace that contains the experiment code. In the `/launch/` d
 
 Just follow the prompts in the terminal in which you ran the script. The password to ssh into the robots is "unicorn".
 
+#####
 To change the policy used for the experiment, change line 4 in `goals.launch`, located in the launch folder, to a path to the desired policy.
 
 #### The Hard Way
