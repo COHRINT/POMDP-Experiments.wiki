@@ -11,7 +11,7 @@ mkdir -p catkin_ws/src
 cd catkin_ws/src/
 catkin_init_workspace
 cd ..
-catkin_build
+catkin_make
 ```
 The workspace can now be sourced to append the proper paths to ROS environment variables.
 ```
