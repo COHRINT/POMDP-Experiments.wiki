@@ -37,7 +37,7 @@ set_indigo () {
 
 Once `set_indigo` has been added to `.bashrc`, save the file. You only need to do this step once!
 
-Next, navigate to your new catkin workspace and clone the repository into `catkin_ws/src/`. Do the same for "vicon_bridge" and "rosbridge_suite."
+Next, navigate to your new catkin workspace and clone the repository into `catkin_ws/src/`. Do the same for "vicon_bridge", [repo here](https://github.com/ethz-asl/vicon_bridge) and "rosbridge_suite." To install rosbridge_suite: `sudo apt-get install ros-indigo-rosbridge-suite`
 
 Then navigate to the launch folder, `catkin_ws/src/pomdp_experiment/launch/`, and change lines 9 & 10 in the `startup.sh` file to your username and workspace name.
 ```
