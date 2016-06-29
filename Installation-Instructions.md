@@ -37,9 +37,19 @@ set_indigo () {
 
 Once `set_indigo` has been added to `.bashrc`, save the file. You only need to do this step once!
 
-Finally, navigate to the launch folder, `catkin_ws/src/pomdp_experiment/launch/`, and change lines 9 & 10 in the `startup.sh` file to your username and workspace name.
+Next, navigate to your new catkin workspace and clone the repository into `catkin_ws/src/`. Do the same for "vicon_bridge" and "rosbridge_suite."
+
+Then navigate to the launch folder, `catkin_ws/src/pomdp_experiment/launch/`, and change lines 9 & 10 in the `startup.sh` file to your username and workspace name.
 ```
 user="ian"
 workspace="catkin_ws"
 ```
+
+Once you have everything you need in the `src` folder, you are ready to build the workspace.
+```
+cd ../
+catkin_make
+```
+If there are errors, there may be dependencies that need to be resolved before the workspace can be built. Do this until the workspace builds with no errors.
+
 You should now be ready to run the experiment. Please see the [run instructions page](http://github.com/COHRINT/POMDP-Experiment/wiki/Run-Instructions) next.
