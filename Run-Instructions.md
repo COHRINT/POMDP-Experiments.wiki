@@ -1,6 +1,12 @@
 ### Running the Experiment
 
-#### The Easy Way
+#### Physical Setup
+
+When calibrating the robots, it is very important that the robot being calibrated is placed on the origin. Ideally, the robots should be calibrated every run of the experiment, but often it is not necessary unless one starts circling goal points.
+
+Once the robots have been calibrated, take care to place them somewhere in the space that will be fully on the robot's occupancy grid. Doing otherwise can cause a multitude of issues, especially with the laser scans.
+
+#### Running the Setup and Code: The Easy Way
 Navigate to the workspace that contains the experiment code. In the `/launch/` directory there is a shell script called `startup.sh` that will launch everything needed to run the experiment with minimal user input. _*Note: this script requires xterm in order to run._
 
 Just follow the prompts in the terminal in which you ran the script. The password to ssh into the robots is "unicorn".
